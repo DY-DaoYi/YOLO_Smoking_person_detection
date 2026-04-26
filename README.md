@@ -1,9 +1,9 @@
 # 🚬 基于 YOLO 的吸烟人员检测系统 (Smoking Person Detection System)
 
-[![Python](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.x-FF4B4B.svg)](https://streamlit.io/)
-[![Ultralytics](https://img.shields.io/badge/Ultralytics-YOLO-7A44FF.svg)](https://github.com/ultralytics/ultralytics)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3.11.15-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.55.0-red)
+![YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-8.4.21-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
 本项目是一个功能完整的吸烟人员检测系统。基于最新的 Ultralytics YOLO 系列模型构建，能够检测图像/视频中的人员、香烟、烟雾、电子烟等目标，辅助进行吸烟行为识别与安全监管。本项目提供了美观、易用的 Streamlit Web 交互界面，非常适合同学们参考与展示。
 
@@ -25,8 +25,8 @@
 >
 > **📥 立即获取资源包：**
 >
-> - 🍞 **面包多**：[点击购买](https://mbd.pub/o/bread/YZWcmJ5yaw==)（**0.7折优惠，自动发货**）
-> - 🐟 **闲鱼**：[点击购买](https://m.tb.cn/h.itBM7lw?tk=UrpO58tn8GJ)（**0.8折优惠**）
+> - 🍞 **面包多**：[点击购买](https://mbd.pub/o/bread/YZWcmZlvZw==)（**3折优惠，自动发货**）
+> - 🐟 **闲鱼**：[点击购买](https://m.tb.cn/h.iGZKKLv?tk=VEvp5QpO9P0)（**3.5折优惠**）
 
 ---
 
@@ -50,7 +50,7 @@
 >
 > | 哔哩哔哩 (Bilibili)                                          | 抖音 (Douyin)                             | 小红书 (Xiaohongshu)                                                                                                                                                                                 | 快手 (Kuaishou)                                           |
 > | -------------------------------------------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-> | [Bilibili](https://www.bilibili.com/video/BV1ZRoVBGEnK/) | [抖音](https://v.douyin.com/0gpjibNhRpA/) | [Xiaohongshu](https://www.xiaohongshu.com/discovery/item/69eacc07000000001e00d9ba?source=webshare&xhsshare=pc_web&xsec_token=YB69rQl2PnXWOy-ZYe3rEvEQxmShB7D7SscSUhV59p0E0=&xsec_source=pc_share) | [Kuaishou](https://www.kuaishou.com/f/X-7Y8CazyxmR91IT) |
+> | [Bilibili](https://www.bilibili.com/video/BV1jHZcBgEj6/) | [抖音](https://v.douyin.com/L-cGyr9e2Fc/) | [Xiaohongshu](https://www.xiaohongshu.com/discovery/item/69edc66a000000003601dbf0?source=webshare&xhsshare=pc_web&xsec_token=YBV5uAsD2pht6wxYQk1hMEZLAk2a_WWYoUNRDDBey2luY=&xsec_source=pc_share) | [Kuaishou](https://www.kuaishou.com/f/X-5kxvk2e8j9T13a) |
 >
 
 ---
@@ -216,8 +216,8 @@ YOLO_Smoking_person_detection/
 >
 > **📥 立即获取资源包：**
 >
-> - 🍞 **面包多**：[点击购买](https://mbd.pub/o/bread/YZWcmJ5yaw==)（**0.7折优惠，自动发货**）
-> - 🐟 **闲鱼**：[点击购买](https://m.tb.cn/h.itBM7lw?tk=UrpO58tn8GJ)（**0.8折优惠**）
+> - 🍞 **面包多**：[点击购买](https://mbd.pub/o/bread/YZWcmZlvZw==)（**3折优惠，自动发货**）
+> - 🐟 **闲鱼**：[点击购买](https://m.tb.cn/h.iGZKKLv?tk=VEvp5QpO9P0)（**3.5折优惠**）
 
 > ---
 
